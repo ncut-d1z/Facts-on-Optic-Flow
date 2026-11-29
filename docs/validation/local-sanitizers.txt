@@ -1,0 +1,13 @@
+Test project /workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/build-sanitize
+    Start 1: solver
+1/4 Test #1: solver ...........................   Passed    0.66 sec
+    Start 2: experiments
+2/4 Test #2: experiments ......................   Passed    0.93 sec
+    Start 3: cli
+3/4 Test #3: cli ..............................   Passed    0.52 sec
+    Start 4: plotting
+4/4 Test #4: plotting .........................   Passed    0.86 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   2.96 sec
