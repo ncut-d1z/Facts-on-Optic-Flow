@@ -1,5 +1,7 @@
 # 正式实验验证报告
 
+> 2026-11-29补充：本报告保留原2,000次上限的正式统计。新增[Fig.8反思与诊断](FIG8_RETROSPECTIVE.md)对同一2,000个输入提高迭代上限至200,000，数值完成数由1,040增至1,789；该补充不替换本报告及原八幅图，也没有使Fig.8变成完整复现通过。原五个2°高残差结果的错误局部极小证据、全量重跑数据和下载入口见[诊断目录](../experiments/fig8-diagnostics/README.md)及[GitHub Release](https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/tag/paper-v1-results-2026-11-29)。
+
 ## 1. 数据来源和运行口径
 
 - 输入目录：`results/paper-v1-final/`（发布统计位于 `experiments/results/paper-v1/`）；本次分析只读，未修改源代码、CSV、INI或实验数据。

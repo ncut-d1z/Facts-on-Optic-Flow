@@ -49,4 +49,8 @@ Fig.8在4°、8°、16°下各有200次迭代上限，不能重现原图的小�
 
 ## 数据发布约定
 
-正式图及逐trial/summary表已纳入仓库产物；原始trial约1.7 GiB，不放入Git历史，另行打包为7个归档。恢复方式、归档大小和校验和见[实验数据说明](EXPERIMENT_DATA.md)。归档的会话交付状态与公开仓库可访问范围分别说明；单独使用种子重跑不等同于原始输入字节已经归档交付。
+正式图及逐trial/summary表已纳入仓库产物；原始trial约1.7 GiB，打包为7个归档发布到[GitHub Release](https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/tag/paper-v1-results-2026-11-29)。全部75,200个原始trial文件及失败结果都保留。恢复方式、准确大小和校验和见[实验数据说明](EXPERIMENT_DATA.md)。
+
+## 2026-11-29：Fig.8原因诊断
+
+补充实验没有修改基线求解器或原八图。相同2,000个输入仅提高迭代上限至200,000，完成数由1,040增至1,789；独立SVD消元及球面局部曲率检查支持原来5个2°高残差解位于错误局部极小附近。其余新增低相关解未被自动归为同一种局部盆地。详细证据见[反思报告](FIG8_RETROSPECTIVE.md)与[完整预算对照](../experiments/fig8-diagnostics/budget-audit/README.md)。基线缺少事先预算敏感性和窄视场初始化反例检查，是本次实现与实验设计的不足。

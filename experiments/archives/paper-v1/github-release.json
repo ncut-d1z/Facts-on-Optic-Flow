@@ -1,0 +1,87 @@
+{
+  "release_id": 462246792,
+  "tag_name": "paper-v1-results-2026-11-29",
+  "html_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/tag/paper-v1-results-2026-11-29",
+  "published_at": "2026-11-29T10:16:47Z",
+  "draft": false,
+  "release_target_commit": "d97d4ceea054b0ecc938534320d5b990157933e6",
+  "formal_solver_source": "0e99add3815f0d8f64e275db44451e9c614b3832",
+  "formal_trial_count": 9400,
+  "formal_raw_file_count": 75200,
+  "supplement_budget_trial_count": 2000,
+  "supplement_case_trial_count": 54,
+  "all_asset_states_uploaded": true,
+  "all_nine_archive_sizes_and_server_sha256_match_local": true,
+  "assets": [
+    {
+      "id": 807949045,
+      "name": "optic-flow-fig8-diagnostics-20261129.tar.gz",
+      "size_bytes": 18639420,
+      "sha256": "d6b435f307dff2245a66770382824ed2f3015993f45dd165f721ddd254ae75ed",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-fig8-diagnostics-20261129.tar.gz"
+    },
+    {
+      "id": 807910772,
+      "name": "optic-flow-paper-v1-raw-g123.tar.gz",
+      "size_bytes": 51023373,
+      "sha256": "b83daa75f410d801ca9e5b2a7a88d94123a7454dc7a0e072b7c7b60042a060f2",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g123.tar.gz"
+    },
+    {
+      "id": 807910911,
+      "name": "optic-flow-paper-v1-raw-g4.tar.gz",
+      "size_bytes": 24657350,
+      "sha256": "d1a3f6dbbd8011ed23261b46c8a370c8726e52b8116256efd380cc777f26e75a",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g4.tar.gz"
+    },
+    {
+      "id": 807911168,
+      "name": "optic-flow-paper-v1-raw-g5-n10000.tar.gz",
+      "size_bytes": 348191759,
+      "sha256": "ef85cd27b20c93579df3964b142305c561ffe15a7d27575994cb373746c17e19",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g5-n10000.tar.gz"
+    },
+    {
+      "id": 807911045,
+      "name": "optic-flow-paper-v1-raw-g5-n3000.tar.gz",
+      "size_bytes": 104997830,
+      "sha256": "eeaa063d1c47bf6d0eef21566e2c3ffa164339037ddde239fbe8d94101629d7b",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g5-n3000.tar.gz"
+    },
+    {
+      "id": 807910948,
+      "name": "optic-flow-paper-v1-raw-g5-small.tar.gz",
+      "size_bytes": 52699555,
+      "sha256": "e55aba6797fce45ebc13c1782f9204193a9af67e6779c3ec0faab983cfe2987e",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g5-small.tar.gz"
+    },
+    {
+      "id": 807911628,
+      "name": "optic-flow-paper-v1-raw-g67.tar.gz",
+      "size_bytes": 27826502,
+      "sha256": "43525d92dfd0ee039635bb4b657d1bdb1ab19efb951839946c07dc415b6ae76e",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g67.tar.gz"
+    },
+    {
+      "id": 807911683,
+      "name": "optic-flow-paper-v1-raw-g8.tar.gz",
+      "size_bytes": 39889860,
+      "sha256": "a9c8fddbf8d16cd7dbe2707f5d9ceb1498e1e90fa3b1245d734c71711cc12371",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-raw-g8.tar.gz"
+    },
+    {
+      "id": 807920060,
+      "name": "optic-flow-paper-v1-tables-and-figures.tar.gz",
+      "size_bytes": 8129091,
+      "sha256": "206e3f7163607bedc8a51affd2ff4d329a5fc6eab1b012287bbb0e574476e6fb",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/optic-flow-paper-v1-tables-and-figures.tar.gz"
+    },
+    {
+      "id": 807949098,
+      "name": "SHA256SUMS",
+      "size_bytes": 944,
+      "sha256": "942d2bd83efefa36e44f037d8784f85538914598f1189a467afd15ca5e486d50",
+      "browser_download_url": "https://github.com/ncut-d1z/Facts-on-Optic-Flow/releases/download/paper-v1-results-2026-11-29/SHA256SUMS"
+    }
+  ]
+}

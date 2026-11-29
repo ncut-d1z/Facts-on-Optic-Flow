@@ -1,0 +1,14 @@
+{
+  "cases": 54,
+  "unique_cases": 54,
+  "converged_all_budgets_pooled": 20,
+  "iteration_limit_all_budgets_pooled": 34,
+  "warning": "Pooled counts are reruns of the same samples, not independent experimental trials.",
+  "baseline_cases_byte_identical": 9,
+  "baseline_files_byte_identical": 27,
+  "all_recorded_input_hashes_unchanged": true,
+  "solver_source_unchanged": true,
+  "parallelism": 3,
+  "sum_solver_seconds": 7.070823505,
+  "total_actual_iterations": 1795360
+}
