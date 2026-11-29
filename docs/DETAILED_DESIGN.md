@@ -1,10 +1,10 @@
 # 详细设计：Facts on Optic Flow 算法与 Fig. 1–8 复现
 
 - 文档版本：0.1；日期：2026-11-29。
-- 状态：**设计稿；尚未实现、构建、运行实验或生成结果图。**
+- 状态：**已批准进入实现的详细设计基线；实际状态见 [实现说明](IMPLEMENTATION_NOTES.md)。**
 - 配套文档：[需求分析](REQUIREMENTS.md)、[概要设计](ARCHITECTURE.md)。
-- 本轮仅交付 `docs/` 下三份文档。下文命令、文件名、默认值和接口均为未来实现规格。
-- 额外依赖 Eigen3 尚未获得批准，下一轮申请后才能确定依赖方案并进入实现。
+- 文中“本轮仅文档”指最初设计阶段；该阶段已结束，下文保留设计规格与历史边界供追溯。
+- 用户已批准Eigen3并授权实现；实现使用Eigen3 3.4.0，未新增其他C++第三方库。
 
 ## 1. 依据、证据等级与复现口径
 
@@ -512,7 +512,7 @@ python3 scripts/plot_figures.py \
 | 路径 | 内容 |
 |---|---|
 | `results/<run>/manifest.ini` | schema、preset、算法/噪声/随机协议、源码commit/dirty标记、平台、编译器、构建选项、时间、完整参数、汇总状态 |
-| `results/<run>/groups/g123/` 等 | 共享实验组；`observations/`、`truth/`、`estimates/` 下按 scan/trial 保存数据 |
+| `results/<run>/groups/g123/trials/s000/t000000/` 等 | 共享实验组；每次trial在同一原子发布目录保存观测、真值、估计、指标与状态 |
 | `results/<run>/fig01/trials.csv` 到 `fig08/trials.csv` | 指向组内原始样本；一行一个 trial，保留所有失败 |
 | `results/<run>/figNN/summary.csv` | 每扫描点、每指标一行，冻结统计口径 |
 | `results/<run>/file_index.csv` | 文件相对路径、字节数和由Python标准库计算的 SHA-256 |
@@ -529,7 +529,7 @@ python3 scripts/plot_figures.py \
 
 `schema_version,figure_id,scan_index,scan_value,scan_unit,metric,metric_unit,aggregate_kind,value,mean,median,q05,q95,n_attempted,n_solver_success,n_solver_failed,n_nonconverged,n_geometry_failed,n_init_failed,n_other_failed,n_valid,n_undefined,n_nonphysical`。
 
-每个 trial 先写临时文件，完成后原子改名；失败也写完整状态。第一版不要求并行调度或断点续跑；重跑写新目录。不得只保留汇总图而丢弃原始观测与失败记录。
+每个 trial 先写临时目录，完成后原子改名；失败也写完整状态。单次运行保留完整迭代轨迹，批量实验使用 `record_trace=false`，仅保留最后一条完整迭代记录并明确标记 `final_only`，控制大批量数据量。第一版不要求并行调度或断点续跑；重跑写新目录。不得只保留汇总图而丢弃原始观测与失败记录。
 
 原始逐点数据可能显著大于汇总表。[D] Git常规提交保留预设、逐trial指标、汇总、清单和8幅图；不将全部大型原始观测自动加入Git。完整 `results/` 在运行设备保留，必要时用Python标准库打包并另行指定交付位置；README说明其位置、可获得性和哈希，不使用未实际上传的下载链接。从种子重新生成不能替代对本次图所用输入的留存。
 
@@ -579,7 +579,7 @@ python3 scripts/plot_figures.py \
 | `evaluate` | 观测、估计、独立真值 | 有状态的指标集合 |
 | `run_experiment` | 已解析预设 | 试验记录、汇总、清单 |
 
-推荐 Eigen3 3.4兼容接口用于 `SelfAdjointEigenSolver` 和小型对称线性求解；此项为**下一轮待申请依赖**，本轮不得安装或实现调用。批准后拟用 `find_package(Eigen3 3.4 REQUIRED NO_MODULE)` 与 `Eigen3::Eigen`；依据 [Eigen官方CMake说明](https://libeigen.gitlab.io/eigen/docs-3.4/TopicCMakeGuide.html)。不启用 `FetchContent` 自动下载，不引入OpenCV、ROS、Boost或额外优化库。若不批准Eigen，另行修改线代后端设计，不擅自转用其他库。
+已获用户批准的 Eigen3 3.4兼容接口用于 `SelfAdjointEigenSolver` 和小型对称线性求解。使用 `find_package(Eigen3 3.4 REQUIRED NO_MODULE)` 与 `Eigen3::Eigen`；依据 [Eigen官方CMake说明](https://libeigen.gitlab.io/eigen/docs-3.4/TopicCMakeGuide.html)。不启用 `FetchContent` 自动下载，不引入OpenCV、ROS、Boost或额外优化库。
 
 未来命令示例，当前不可执行：
 
@@ -634,5 +634,4 @@ V03/V10/V11是待实现验证的工程目标，不是论文保证；若固定点
 
 若固定点法或原文缺失条件使某图未能复现预期，应如实标明未通过及诊断证据，不能把创建图片文件本身当作实验成功。
 
-**下一轮先申请 Eigen3 及说明 Matplotlib 的运行依赖环境；本轮只完成设计文档，不启动实现。**
-
+**依赖批准及实现授权已完成。实际构建、实验和复现状态见实现说明；上述最初设计阶段的限制不再阻止已授权的实现。**
