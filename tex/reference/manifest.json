@@ -8,7 +8,7 @@
   "volume": "56",
   "pages": "247–254",
   "year": 1987,
-  "source": "User-provided original PDF; not included in the repository",
+  "source": "reference/original.pdf",
   "source_uploaded_name": "Facts on optic flow (J. J. Koenderink Andrea J. Doorn) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
   "source_sha256": "8f495bf993784edfa1f8ee64c81ca849ce556e0d9cc0c923808a9282ab24373a",
   "source_bytes": 707146,
@@ -21,5 +21,5 @@
   ],
   "policy": "Transcribe the visible source without correcting apparent errors; OCR is not authoritative.",
   "figures": "Eight lossless crops of the original embedded page images; no plots regenerated.",
-  "source_stored_in_repository": false
+  "source_stored_in_repository": true
 }

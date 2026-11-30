@@ -26,7 +26,10 @@ def sha256(path: Path) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source-pdf", type=Path, help="User-provided original PDF, kept outside the repository")
+    parser.add_argument(
+        "--source-pdf", type=Path, default=ROOT / "reference/original.pdf",
+        help="Original PDF to compare (default: bundled tex/reference/original.pdf)",
+    )
     args = parser.parse_args()
     manifest = json.loads((ROOT / "reference/manifest.json").read_text(encoding="utf-8"))
     source_path = args.source_pdf
@@ -83,6 +86,8 @@ def main() -> None:
         })
 
     log_path = ROOT / "output/build-console.txt"
+    if not log_path.is_file():
+        log_path = ROOT / "validation/xelatex-build.txt"
     log = log_path.read_text(encoding="utf-8")
     forbidden = ["Missing character:", "Overfull ", "LaTeX Font Warning", "Undefined control sequence"]
     assert not any(word in log for word in forbidden), "Review XeLaTeX diagnostics"

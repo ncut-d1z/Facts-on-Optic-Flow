@@ -1,6 +1,6 @@
 # Facts on Optic Flow：原文 LaTeX 重排
 
-[编译后的论文 PDF](output/facts-on-optic-flow.pdf) · [原稿来源记录](reference/manifest.json) · [核验记录](validation/README.md)
+[编译后的论文 PDF](output/facts-on-optic-flow.pdf) · [原始扫描 PDF](reference/original.pdf) · [原稿来源记录](reference/manifest.json) · [核验记录](validation/README.md)
 
 本目录以用户提供的 **J. J. Koenderink、Andrea J. van Doorn, “Facts on Optic Flow”, Biological Cybernetics 56, 247–254 (1987)** 为唯一转录依据。正文、公式、图注、参考文献均按扫描页转录为可编辑 LaTeX；图 1–8 与期刊标识使用原扫描裁切图。没有以仓库的算法实现、后续数学分析或重新生成的实验图替换原论文内容。
 
@@ -39,6 +39,7 @@ xelatex -interaction=nonstopmode -halt-on-error -file-line-error -output-directo
 | `assets/fig-01.png`–`fig-08.png` | 原扫描的八幅图，无损裁切，未重画 |
 | `assets/journal-logo.png` | 第一页原刊物标识 |
 | `fonts/` | 未修改的 Nimbus Roman 字体及其许可 |
+| `reference/original.pdf` | 用户提供的原始 PDF，逐字节保留，供直接对照与默认完整核验 |
 | `reference/manifest.json` | 原稿文件名、来源、尺寸与 SHA-256 |
 | `output/facts-on-optic-flow.pdf` | 已编译产物 |
 | `validation/`、`scripts/verify.py` | 图像裁切坐标、核验记录和可重复检查 |
@@ -47,7 +48,7 @@ xelatex -interaction=nonstopmode -halt-on-error -file-line-error -output-directo
 
 扫描图像优先于其 OCR 层。OCR 中的 `Doom`、`foUowing` 等误识别按可见印刷文字转录；这不改变原论文。原印刷内容中疑似有误的公式、用词和数值保持原样。例如，第 249 页初始化式仍是两个均值的并矢积，第 250 页仍保留 `radial per second` 和 `not small (say less than one tenth)`，第 252 页仍保留 `veridity`，第 254 页参考文献仍保留 `B208:385–387`。
 
-原文件是扫描图像，不能从中恢复原排字机的字库。重排采用 Times 风格的字体和原位置、原分行；字符轮廓、扫描墨迹与噪点不与原扫描逐像素相同。八幅图保持原始像素；可使用用户提供的原扫描 PDF 直接对照，仓库只记录其来源和哈希，不额外发布完整原稿附件。这一区别不作为修改原文或调整论文论述的理由。
+原文件是扫描图像，不能从中恢复原排字机的字库。重排采用 Times 风格的字体和原位置、原分行；字符轮廓、扫描墨迹与噪点不与原扫描逐像素相同。八幅图保持原始像素；原始扫描 PDF 保存在 `reference/original.pdf`，并记录来源和 SHA-256，供直接对照。这一区别不作为修改原文或调整论文论述的理由。
 
 需要再次核验时，安装 PyMuPDF 与 Pillow 后运行：
 
@@ -55,10 +56,10 @@ xelatex -interaction=nonstopmode -halt-on-error -file-line-error -output-directo
 python3 tex/scripts/verify.py
 ```
 
-如需同时复核原始裁切像素，提供原稿的本地路径：
+无参数运行默认使用仓库内的 `reference/original.pdf`，完整复核原稿哈希和八幅图的原始裁切像素。也可通过参数指定另一份本地原稿：
 
 ```bash
 python3 tex/scripts/verify.py --source-pdf /path/to/original.pdf
 ```
 
-该检查覆盖页数、页面尺寸、可提取文本、图像位置与编译诊断；提供原稿时，还核对原稿哈希和图像裁切像素。全文和公式的正确转录仍须结合原扫描页进行视觉核对。
+该检查覆盖页数、页面尺寸、可提取文本、原稿哈希、图像裁切像素、图像位置与编译诊断。编译诊断优先读取本地 `output/build-console.txt`；新检出目录没有该辅助文件时，使用已提交的 `validation/xelatex-build.txt`。全文和公式的正确转录仍须结合原扫描页进行视觉核对。

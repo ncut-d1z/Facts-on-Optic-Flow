@@ -2,11 +2,13 @@
 
 ## 核验对象
 
-- 原稿：用户提供的八页扫描 PDF，未作为额外附件发布到仓库；来源与 SHA-256 见 [`../reference/manifest.json`](../reference/manifest.json)。
+- 原稿：[`../reference/original.pdf`](../reference/original.pdf)，用户提供的八页扫描 PDF，逐字节保留；来源与 SHA-256 见 [`../reference/manifest.json`](../reference/manifest.json)。
 - 重排：[`../output/facts-on-optic-flow.pdf`](../output/facts-on-optic-flow.pdf)，由本目录 LaTeX 源码通过 XeLaTeX 编译。
 - 编译记录：[`xelatex-build.txt`](xelatex-build.txt)。
-- 机器检查：[`checks.json`](checks.json)，通过 `python3 tex/scripts/verify.py --source-pdf /path/to/original.pdf` 可完整重新生成；不提供原稿时，跳过原图像素与原稿哈希比较。
+- 机器检查：[`checks.json`](checks.json)，通过 `python3 tex/scripts/verify.py` 可使用仓库内原稿完整重新生成；`--source-pdf /path/to/original.pdf` 可显式指定另一份本地原稿。
 - 八图裁切记录：[`figure-crops.json`](figure-crops.json)，记录原始页面、原始像素矩形和实际版面坐标。
+
+核验脚本优先检查本地 `output/build-console.txt`；新检出目录没有该辅助文件时，检查本目录已提交的 `xelatex-build.txt`，无需为核验现有产物重新编译。
 
 ## 结果
 
@@ -48,4 +50,4 @@
 
 ## 核验的边界
 
-机器检查验证结构、尺寸、图像、若干原文锚点及编译诊断，不能代替全部文字和公式的人工视觉复核。原稿是扫描图像；采用 Times 风格字形重新排字后，字符轮廓及扫描噪点不会与原扫描逐像素相同。八幅图是原始像素的无损裁切；用户持有的原始 PDF 可用于继续逐页对照。
+机器检查验证结构、尺寸、图像、若干原文锚点及编译诊断，不能代替全部文字和公式的人工视觉复核。原稿是扫描图像；采用 Times 风格字形重新排字后，字符轮廓及扫描噪点不会与原扫描逐像素相同。八幅图是原始像素的无损裁切；随仓库保存的原始 PDF 可用于继续逐页对照。
