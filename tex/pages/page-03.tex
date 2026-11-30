@@ -1,0 +1,138 @@
+% Printed page 249. Faithful transcription of the supplied scan.
+% The original dyadic initialization is intentionally NOT corrected.
+\putblock{61.0}{81.6}{231.5}{%
+\jline{Thus the visual world shrinks or expands with faulty}
+\jline{estimates of speed. [For example, the passengers in a}
+\jline{plane usually dramatically underestimate their speed}
+\jline{and consequently the distances. For a given apparent}
+\jline{size and an underestimated distance, the true sizes of}
+\jline{objects will also be dramatically underestimated.}
+\jline{Mountain ranges may be perceived as small scale}
+\lline{models (Emmer's law).]}
+}
+\putblock{61.2}{194.7}{231.5}{\noindent\fontsize{10bp}{11.8bp}\selectfont\textbf{A Least Squares Solution}}
+\putblock{61.0}{212.6}{231.5}{%
+\jline{Least squares solutions have been studied by several}
+\jline{authors (Maybank 1986; Bruss and Horn 1983). We}
+\jline{consider a simple direct method here. We state the}
+\jline{problem as follows: we are given a set of pairs ($\mathbf{p}_i,\mathbf{d}_i$)}
+\jline{$i=1,\ldots,N$ which are empirical quantities of the flow}
+\jline{field and the directions for a given set of markers. We}
+\jline{will make an estimate $\mathbf{t}'$ for the appearance point, $\mathbf{R}'$ for}
+\jline{the rotation and $\mu'_i$ for the reduced nearnesses. From}
+\lline{these estimates we expect the values}
+}
+\putblock{61.20}{327.95}{231.5}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{0.99027}[1]{$\mathbf{p}'_i=-\mu'_i(\mathbf{t}'-(\mathbf{t}'\cdot\mathbf{d}_i)\mathbf{d}_i)-\mathbf{R}'\times\mathbf{d}_i$}}
+}
+\putblock{61.0}{348.5}{231.5}{%
+\jline{for the parallax. Then the total mean squared error}
+\lline{that characterizes the quality of the estimates is}
+}
+\putblock{60.45}{378.90}{231.5}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.99752}[1]{$\textstyle E=(1/N)\sum\limits_{i=1}^{N}\lVert\mathbf{p}_i-\mathbf{p}'_i\rVert^2\,.$}}
+}
+\putblock{60.5}{413.5}{231.5}{%
+\jline{We obtain a simple problem now: pick such ($\mathbf{t}',\mathbf{R}',\mu'_i$)}
+\jline{that the mean squared error becomes minimal under}
+\jline{the constraint $\lVert\mathbf{t}'\rVert=1$. This leads to the following}
+\lline{variational problem:}
+}
+\putblock{60.90}{466.20}{231.5}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.93614}[1]{$\textstyle\delta\left[(1/N)\sum\limits_{i=1}^{N}\lVert\mathbf{p}_i-\mathbf{p}'_i\rVert^2+\lambda((\mathbf{t}'\cdot\mathbf{t}')-1)\right]=0$}}
+}
+\putblock{61.2}{501.8}{231.5}{%
+\lline{(where $\lambda$ is a Lagrange multiplier).}
+\jline{\hspace*{15bp}From this expression we immediately obtain the}
+\jline{following set of equations through algebraic manipu-}
+\lline{lation (we omit the primes for the sake of readability):}
+}
+\putblock{60.70}{554.75}{231.5}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{1.05167}[1]{$\displaystyle\mu_i=-\frac{\mathbf{t}\cdot(\mathbf{p}_i-\mathbf{d}_i\times\mathbf{R})}{1-(\mathbf{t}\cdot\mathbf{d}_i)^2}$}}
+}
+\putblock{65.30}{586.85}{226.7}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.98063}[1]{$\mathbf{t}=-\xi\{\langle\mu\mathbf{p}\rangle+\mathbf{R}\times\langle\mu\mathbf{d}\rangle-\langle\mu^2(\mathbf{t}\cdot\mathbf{d})\mathbf{d}\rangle\}$}}
+}
+\putblock{61.20}{605.85}{231.5}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.95681}[1]{$\mathbf{R}=\langle\mathbf{p}\times\mathbf{d}\rangle+\mathbf{t}\times\langle\mu\mathbf{d}\rangle+\langle(\mathbf{R}\cdot\mathbf{d})\mathbf{d}\rangle$}}
+}
+\putblock{61.0}{624.0}{231.5}{%
+\jline{(the angular brackets denote averaging over all}
+\lline{markers).}
+\jline{\hspace*{15bp}The Lagrange multiplier has been redefined for}
+\jline{convenience ($\xi$) and follows trivially from the condition}
+\jline{$\mathbf{t}\cdot\mathbf{t}=1$. Note that this set of equations is not an explicit}
+\jline{solution of the variational problem, but merely a}
+\jline{restatement of the problem in a convenient format, i.e.,}
+\jline{a format that is immediately suitable to an iterative}
+\lline{solution procedure.}
+}
+
+\putblock{310.1}{81.4}{231.2}{%
+\jline{\hspace*{15bp}One may indeed solve this set of (nonlinear)}
+\jline{equations in an iterative fashion. In order to streamline}
+\lline{the algorithm we introduce the two dyadics}
+}
+\putblock{309.35}{126.15}{231.2}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{1.07309}[1]{$\overleftrightarrow{\symit{\Delta}}=\langle\overleftrightarrow{I}-\mathbf{d}\otimes\mathbf{d}\rangle^{-1}$}}
+}
+\putblock{310.1}{146.6}{231.2}{%
+\jline{(here the operator $\otimes$ denotes the dyadic product) and}
+}
+\putblock{309.60}{167.95}{231.2}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.96742}[1]{$\overleftrightarrow{\symit{\Pi}}=\langle\mathbf{p}\times\mathbf{d}\rangle\otimes\langle\mathbf{p}\times\mathbf{d}\rangle\,.$}}
+}
+\putblock{310.1}{188.4}{231.2}{%
+\noindent We use as an initial estimate:
+}
+\putblock{314.2}{203.9}{227.1}{%
+\lline{$\mathbf{t}_0$: the eigenvector for the smallest eigenvalue of $\overleftrightarrow{\symit{\Pi}}$;}
+}
+\putblock{310.05}{227.70}{231.0}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{1.04839}[1]{$\mathbf{R}_0$: $\overleftrightarrow{\symit{\Delta}}\cdot\langle\mathbf{p}\times\mathbf{d}\rangle$}}
+}
+\putblock{309.8}{248.2}{231.5}{%
+\jline{and iterate the three basic expressions as stated except}
+\lline{for the fact that the iteration for $\mathbf{R}$ can be simplified to:}
+}
+\putblock{309.60}{281.20}{231.2}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.94299}[1]{$\mathbf{R}-\mathbf{R}_0=\overleftrightarrow{\symit{\Delta}}\cdot(\mathbf{t}\times\langle\mu\mathbf{d}\rangle)\,.$}}
+}
+\putblock{310.1}{301.9}{231.2}{%
+\jline{This leads to a simple numerical process that can be}
+\jline{reiterated until the result converges to an invariant}
+\lline{``solution''.}
+\jline{\hspace*{15bp}Empirically, this process when numerically im-}
+\jline{plemented proves to converge to acceptable or even}
+\jline{very good solutions (as judged from the mean square}
+\jline{error and the a priori knowledge of the true circum-}
+\jline{stances) in a short time. It was found to be quite}
+\jline{practical to do computations for a few hundred fiducial}
+\jline{points on a microcomputer (Intel 8086/8087 pair). We}
+\jline{don't worry about convergence here. Any solution that}
+\jline{approaches the theoretical minimum of the error is}
+\jline{acceptable and we always reach such a state. We study}
+\jline{the scatter in the result for various input realizations.}
+\jline{Note that the solution yields both the direction of the}
+\jline{vanishing point and the rotation, i.e., the ego-motion}
+\jline{which is essential in navigational problems as well as}
+\lline{the reduced nearnesses, i.e., the ``shape from motion''.}
+\jline{\hspace*{15bp}The above formulae yield a valuable insight in the}
+\jline{fault tolerances of the problem. This is especially}
+\jline{important because the least squares solution sets the}
+\jline{limit of accuracy for \textit{any} algorithm, no matter how}
+\lline{fancy.}
+}
+\putblock{310.6}{594.1}{231.0}{\noindent\fontsize{10bp}{11.8bp}\selectfont\textbf{General Conclusions}}
+\putblock{310.3}{612.0}{231.2}{%
+\jline{In practical applications the accuracy of optic flow}
+\jline{calculations is usually limited because of two factors:}
+\jline{the limited field of view and the accuracy of flow}
+\jline{measurement. Let us first consider the latter factor.}
+\jline{The error in the inputs ($\mathbf{d}_i$, $\mathbf{p}_i$) is usually dominated by}
+\jline{the limited accuracy of motion parallax assessment,}
+\jline{thus the errors in the parallax vectors typically far}
+\jline{outweight those in the viewing directions. Let us}
+\jline{consider the following model: the viewing directions}
+\jline{are exact, whereas the motion parallax vector is}
+}

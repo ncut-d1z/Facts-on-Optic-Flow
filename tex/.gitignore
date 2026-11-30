@@ -1,0 +1,5 @@
+/.build/
+/output/*
+!/output/facts-on-optic-flow.pdf
+/validation/rendered/
+__pycache__/

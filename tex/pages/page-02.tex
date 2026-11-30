@@ -1,0 +1,130 @@
+% Printed page 248. Faithful transcription of the supplied scan.
+% Coordinates are in PDF bp, measured from the upper-left corner.
+% Small horizontal display scales reproduce the original printed line widths.
+% Original wording and formulae, including unusual grammar, are retained.
+\putblock{59.8}{82.6}{233.1}{%
+\jline{``rigidity hypothesis'' (Mach 1962; Ullman 1979;}
+\jline{Koenderink 1986)]. Otherwise the position of fiducial}
+\jline{points is unconstrained except for the fact that we will}
+\jline{disregard points that coincide with the vantage point}
+\lline{itself.}
+\jline{\hspace*{15bp}For the analysis it is of obvious convenience to pick}
+\jline{a system of spherical coordinates, centered on the}
+\jline{vantage point. Thus the vantage point is at the origin $\mathbf{0}$}
+\jline{and the fiducial points ($i=1,\ldots,N$ of them) are at the}
+\jline{positions $\mathbf{Q}_i$. The system ``sees'' the fiducial points in}
+\jline{the directions $\mathbf{d}_i=\mathbf{Q}_i/Q_i$. We call the $N$ directions $\mathbf{d}_i$ the}
+\jline{``markers''. The distance of the fiducial point for a}
+\jline{marker $\mathbf{d}_i$ is $\varrho_i(=Q_i)$. We will also have occasion to use}
+\jline{its reciprocal, the ``nearness'' $\sigma_i=1/\varrho_i$. This parameter}
+\jline{is convenient because of the fact that the direction is}
+\jline{proportional to the position vector with the nearness}
+\lline{as the constant of proportionality.}
+\jline{\hspace*{15bp}A movement of the vantage point can always be}
+\jline{characterized unambiguously by a translation $\mathbf{T}$ and a}
+\jline{rotation $\mathbf{R}$ about an axis through the vantage point}
+\jline{(Chasles' theorem). For an (infinitesimal) incremental}
+\jline{time $\symit{\Delta} t$ the displacement of a fiducial point relative to}
+\lline{the vantage point is}
+}
+\putblock{58.80}{362.15}{233.1}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{1.03562}[1]{$\symit{\Delta}\mathbf{Q}_i=-(\mathbf{T}+\mathbf{R}\times\mathbf{Q}_i)\symit{\Delta} t\,.$}}
+}
+\putblock{59.8}{382.6}{233.1}{%
+\jline{The change in the position of the corresponding}
+\jline{marker is only due to a \textit{transverse movement} (``trans-}
+\jline{verse'' meaning perpendicular to the direction, ``radial''}
+\jline{meaning in the direction of the line of sight). Thus we}
+\lline{have the following relation for the change in direction:}
+}
+\putblock{59.25}{450.75}{233.1}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{1.02034}[1]{$\symit{\Delta}\mathbf{d}_i=-\sigma_i(\mathbf{T}-(\mathbf{T}\cdot\mathbf{d}_i)\mathbf{d}_i+\mathbf{R}\times\mathbf{Q}_i)\symit{\Delta} t\,.$}}
+}
+\putblock{60.0}{470.7}{233.1}{%
+\jline{(The translation is decremented by its radial part, the}
+\jline{rotation term is perpendicular to the direction}
+\lline{anyway.)}
+\jline{\hspace*{15bp}The motion parallax $\mathbf{p}$ is simply the time derivative}
+\lline{of the direction. Consequently we have}
+}
+\putblock{59.75}{536.15}{233.1}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{1.00459}[1]{$\mathbf{p}_i=\partial\mathbf{d}_i/\partial t=-\sigma_i(\mathbf{T}-(\mathbf{T}\cdot\mathbf{d}_i)\mathbf{d}_i)-\mathbf{R}\times\mathbf{d}_i\,.$}}
+}
+\putblock{59.8}{554.7}{233.1}{%
+\jline{[The motion parallax is a three-dimensional vector.}
+\jline{But because this vector is constrained to be orthogonal}
+\jline{to the direction, it has actually only two degrees of}
+\jline{freedom and may equally well be treated as a (two-}
+\jline{dimensional) tangent vector of the manifold of direc-}
+\jline{tions of view. The fact that it has three components}
+\jline{rather than two is actually an advantage in practical}
+\jline{work (e.g., numerical analysis) because no everywhere}
+\jline{smooth and nonsingular coordinate frame exists for}
+\jline{this manifold. The convenience is similar to that of the}
+\lline{``homogeneous coordinates'' in projective geometry.]}
+\jline{\hspace*{15bp}The direction and the parallax (which is nothing}
+\jline{else but the ``optic flow'') are \textit{measurable quantities} and}
+\jline{will be considered given (up to a certain accuracy and}
+\jline{subject to field of view constraints, v.i.), whereas the}
+}
+
+\putblock{309.8}{83.1}{232.3}{%
+\jline{nearnesses, the rotation, and the direction of the}
+\jline{vanishing point of the translation are the unknowns}
+\lline{that one would like to extract if at all possible.}
+\jline{\hspace*{15bp}It is clear from the outset that because of simple}
+\jline{arguments of dimensional analysis one cannot hope to}
+\jline{recover the nearnesses from mere angular measure-}
+\jline{ments (directions and angular speeds). Thus it makes}
+\jline{good sense to form dimensionless combinations of the}
+\jline{speed and the nearnesses. One convenient way to do}
+\jline{this is to write $\mathbf{T}=\mathbf{t}T$, where the unit vector $\mathbf{t}$ denotes}
+\jline{the direction of translation or the ``appearance point''}
+\jline{(the opposite of the ``vanishing point'' $-\mathbf{t}$) and $T$ the}
+\jline{speed. Then the products $\mu_i=\sigma_i T$ are of the dimension}
+\jline{of reciprocal time (similar to the well known ``time to}
+\jline{contact'' as a measure of nearness), we call them the}
+\jline{``reduced nearnesses''. Our basic set of equations then}
+\lline{becomes}
+}
+\putblock{309.55}{294.00}{232.3}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=1mu\medmuskip=1mu\thickmuskip=1.5mu \scalebox{1.02582}[1]{$\mathbf{p}_i=-\mu_i(\mathbf{t}-(\mathbf{t}\cdot\mathbf{d}_i)\mathbf{d}_i)-\mathbf{R}\times\mathbf{d}_i=-(\mathbf{A}_i+\mathbf{R})\times\mathbf{d}_i$}}
+}
+\putblock{309.8}{318.3}{232.3}{%
+\jline{where $\mathbf{A}_i=\mu_i\mathbf{d}_i\times\mathbf{t}$ denotes the ``apparent rotation'' due}
+\jline{to the translation. In this relation the directions and}
+\jline{parallax vectors are known and the reduced near-}
+\jline{nesses, the direction of the vanishing point and the}
+\jline{rotation are unknown quantities. The speed does no}
+\jline{longer play a part. We consider this to be the most}
+\jline{convenient representation of the basic relations of}
+\jline{dynamic natural perspective. There are $4N$ measure-}
+\jline{ments (two components of the parallax and the}
+\jline{direction each), $N+5$ unknowns (the reduced near-}
+\jline{nesses and two components of the direction of the}
+\jline{vanishing point, three of the rotation) and $2N$ equa-}
+\jline{tions (namely one for each component of the motion}
+\jline{parallax vector); thus there is some hope for a unique}
+\jline{solution to exist whenever the number of fiducial}
+\jline{points exceeds four. In the sequel we assume that this}
+\jline{number always exceeds four and that several other}
+\jline{conditions are satisfied (e.g., the four points should not}
+\jline{coincide, the four points should ``be in general po-}
+\jline{sition'', etc.) such that no degeneracy occurs. We are}
+\jline{not at all interested in ``minimal configurations'' here}
+\jline{(we consider this issue to be of academical rather than}
+\jline{practical interest), thus we skip a discussion of degen-}
+\lline{eracy at this place.}
+\jline{\hspace*{15bp}Note that any solution has to be ambiguous with}
+\jline{respect to scale: at best one can obtain the reduced}
+\jline{nearness which does not depend on the unit of length.}
+\jline{Only from prior information (from sources other than}
+\jline{optical ones) can one obtain the speed and thus}
+\jline{calibrate the solution (e.g., walking movements of a}
+\jline{certain type will result in a certain speed, etc.). Let $T$ be}
+\jline{the true, $T^*$ the a priori estimated speed. Then the}
+\lline{estimated distances are}
+}
+\putblock{310.35}{718.15}{232.3}{%
+\noindent {\fontsize{10bp}{11.8bp}\selectfont\thinmuskip=3mu\medmuskip=4mu\thickmuskip=5mu \scalebox{0.96369}[1]{$\varrho^*=T^*/\mu=(T^*/T)\cdot(T/\mu)=(T^*/T)\varrho\,.$}}
+}

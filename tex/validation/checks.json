@@ -1,0 +1,151 @@
+{
+  "source_sha256": "8f495bf993784edfa1f8ee64c81ca849ce556e0d9cc0c923808a9282ab24373a",
+  "original_pdf_compared": true,
+  "output_sha256": "a5d8501ca05f368708d964762b1005a31824a41b235b3012b21e7e709955e8a5",
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "printed_page": 247,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 3829,
+      "placed_images": 1
+    },
+    {
+      "pdf_page": 2,
+      "printed_page": 248,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 5114,
+      "placed_images": 0
+    },
+    {
+      "pdf_page": 3,
+      "printed_page": 249,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 4167,
+      "placed_images": 0
+    },
+    {
+      "pdf_page": 4,
+      "printed_page": 250,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 5120,
+      "placed_images": 0
+    },
+    {
+      "pdf_page": 5,
+      "printed_page": 251,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 4514,
+      "placed_images": 0
+    },
+    {
+      "pdf_page": 6,
+      "printed_page": 252,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 2031,
+      "placed_images": 4
+    },
+    {
+      "pdf_page": 7,
+      "printed_page": 253,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 1289,
+      "placed_images": 4
+    },
+    {
+      "pdf_page": 8,
+      "printed_page": 254,
+      "size_bp": [
+        597.28003,
+        785.0
+      ],
+      "text_characters": 3326,
+      "placed_images": 0
+    }
+  ],
+  "figures": [
+    {
+      "figure": 1,
+      "asset": "fig-01.png",
+      "sha256": "b7c2355c9bd158b386d6eb03dcd287bd5958ca9353e9cabafe2a5e057f416a51",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.008445
+    },
+    {
+      "figure": 2,
+      "asset": "fig-02.png",
+      "sha256": "911b1e07f9542de2ed345f4f1465ab8a93ca268b5ea8bd315285833753fc0367",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.00845
+    },
+    {
+      "figure": 3,
+      "asset": "fig-03.png",
+      "sha256": "e3789a7cd2c3acb0ec3911f8dcda78a0bdf2a84dc1f69e0fbc7f3ec28b76b62f",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.004019
+    },
+    {
+      "figure": 4,
+      "asset": "fig-04.png",
+      "sha256": "c44a9920c642675abf79acafcfd016bbb8d2b3614b2d8a673b4dd2f1fac657a7",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.00845
+    },
+    {
+      "figure": 5,
+      "asset": "fig-05.png",
+      "sha256": "6ae19266a70c72380b26d4c45aafd12d0fbc434edc151494b3aa1b8b14ae1116",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.008438
+    },
+    {
+      "figure": 6,
+      "asset": "fig-06.png",
+      "sha256": "fa8a996496682415ce40e14a4e99a1ea43c88a040f98532a2c4ff8a446e7555d",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.008464
+    },
+    {
+      "figure": 7,
+      "asset": "fig-07.png",
+      "sha256": "fc563c5712975b57eb5f35a9ed599c247768e8e538861d0e35b097b2a5110121",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.004033
+    },
+    {
+      "figure": 8,
+      "asset": "fig-08.png",
+      "sha256": "734a6eed5e10ff342e8ee009d1b6c85322af2549b44b1c4fa513d49dd6046893",
+      "different_source_pixels": 0,
+      "maximum_placement_difference_bp": 0.008411
+    }
+  ],
+  "source_wording_spot_checks": 6,
+  "xelatex_missing_glyphs": 0,
+  "xelatex_overfull_boxes": 0,
+  "xelatex_font_substitution_warnings": 0,
+  "limitations": "Visual proofreading remains necessary; this check does not prove full text or pixel identity."
+}

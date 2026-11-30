@@ -1,0 +1,82 @@
+% !TeX program = xelatex
+% Faithful transcription: do not emend the source paper's text or equations.
+\documentclass[10pt]{article}
+\usepackage[paperwidth=597.28bp,paperheight=785bp,margin=0bp]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\usepackage{eso-pic}
+\setmainfont{NimbusRoman}[Path=fonts/,Extension=.otf,
+  UprightFont=*-Regular,BoldFont=*-Bold,
+  ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\setmathfont{Latin Modern Math}
+\setmathfont[Path=fonts/,range=up/{latin,Latin,num}]{NimbusRoman-Regular.otf}
+\setmathfont[Path=fonts/,range=it/{latin,Latin}]{NimbusRoman-Italic.otf}
+\setmathfont[Path=fonts/,range=bfup/{latin,Latin}]{NimbusRoman-Bold.otf}
+\pagestyle{empty}
+\setlength{\parindent}{0bp}
+\setlength{\parskip}{0bp}
+\setlength{\unitlength}{1bp}
+\setlength{\lineskip}{0bp}
+\setlength{\lineskiplimit}{-10bp}
+\frenchspacing
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=6bp
+\newcommand{\bodyfont}{\fontsize{11bp}{11.8bp}\selectfont
+  \spaceskip=0.25em plus 0.20em minus 0.18em\relax}
+% Fixed original lines prevent a font substitution from changing pagination.
+% Long lines are fitted horizontally; their words and mathematical content
+% stay editable. Last paragraph lines retain their natural length.
+\newsavebox{\paperlinebox}
+\newcommand{\jline}[1]{\par\noindent\begingroup
+  \sbox{\paperlinebox}{#1}%
+  \ifdim\wd\paperlinebox>\linewidth
+    \resizebox{\linewidth}{\height}{\usebox{\paperlinebox}}%
+  \else
+    \hbox to\linewidth{\spaceskip=0.25em plus 1fil\relax #1}%
+  \fi\endgroup\par}
+\newcommand{\lline}[1]{\par\noindent\begingroup
+  \sbox{\paperlinebox}{#1}%
+  \ifdim\wd\paperlinebox>\linewidth
+    \resizebox{\linewidth}{\height}{\usebox{\paperlinebox}}%
+  \else\usebox{\paperlinebox}\fi\endgroup\par}
+% Each block is anchored at its top in PDF points (bp), measured from the
+% upper-left corner. Explicit linebreaks retain the source's line division.
+\newcommand{\putblock}[4]{%
+  \AddToShipoutPictureFG*{\AtPageUpperLeft{%
+    \put(#1bp,-#2bp){\makebox[0pt][l]{%
+      \raisebox{-\height}{\parbox[t]{#3bp}{\bodyfont #4}}}}}}}
+\newcommand{\putfigure}[4]{%
+  \AddToShipoutPictureFG*{\AtPageUpperLeft{%
+    \put(#1bp,-#2bp){\makebox[0pt][l]{%
+      \raisebox{-\height}{\includegraphics[width=#3bp]{assets/#4}}}}}}}
+\newcommand{\paperheading}[1]{\textbf{#1}\par}
+\NewDocumentEnvironment{papercolumn}{mmm+b}{\putblock{#1}{#2}{#3}{#4}}{}
+\newcommand{\runningpage}[3]{\putblock{#1}{#2}{30}{\fontsize{9bp}{11bp}\selectfont #3}}
+\begin{document}
+\input{pages/page-01.tex}
+\null\newpage
+\runningpage{59.8}{57.1}{248}
+\input{pages/page-02.tex}
+\null\newpage
+\runningpage{527.3}{56.5}{249}
+\input{pages/page-03.tex}
+\null\newpage
+\runningpage{59.8}{57.1}{250}
+\input{pages/page-04.tex}
+\null\newpage
+\runningpage{526.6}{56.0}{251}
+\input{pages/page-05.tex}
+\null\newpage
+\runningpage{60.0}{56.0}{252}
+\input{pages/page-06.tex}
+\null\newpage
+\runningpage{527.0}{55.8}{253}
+\input{pages/page-07.tex}
+\null\newpage
+\runningpage{60.0}{55.8}{254}
+\input{pages/page-08.tex}
+\null
+\end{document}

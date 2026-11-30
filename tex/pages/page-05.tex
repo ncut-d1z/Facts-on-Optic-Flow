@@ -1,0 +1,147 @@
+% Original PDF page 5, printed page 251. No editorial corrections.
+% Coordinates are in PDF bp; Y denotes the visible-ink top.
+\putblock{60.2}{82.0}{230.7}{%
+\jline{$\delta$. First consider the case of a pure translation. Then the}
+\jline{field lines are hemi great circles, running from ap-}
+\jline{pearance point to vanishing point. Let the center of the}
+\jline{field of view be situated at an angle $\Lambda$ from either the}
+\jline{appearance or the vanishing point. Then the angle}
+\jline{between any two parallax vectors in the visual field will}
+\lline{be less than}
+}
+\putblock{60.2}{171.3}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent $\xi\sim\delta\cot\Lambda$ (to first order in $\delta$)}
+\putblock{60.2}{189.5}{230.7}{%
+\jline{as can be found from elementary spherical trigonome-}
+\jline{try. The vanishing point will be located on the correct}
+\jline{great circle, but its position on this circle will be}
+\lline{completely uncertain whenever}
+}
+\putblock{60.2}{244.7}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent $\xi\sim\delta\cot\Lambda<\alpha/\sqrt{2}$}
+\putblock{60.2}{263.5}{230.7}{%
+\jline{(or, again for the pedestrian, when $\delta<4.05\operatorname{tg}\Lambda$}
+\lline{degrees).}
+}
+\putblock{60.2}{287.2}{230.7}{%
+\jline{\hspace*{15bp}Similarly for a purely rotational field, the field lines}
+\jline{are small circles encircling the poles. When the field of}
+\jline{view of diameter $\delta$ is at distance $\Lambda$ from one of the}
+\jline{poles, the angular variations in the parallax field are}
+\lline{again less than}
+}
+\putblock{60.2}{352.2}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent $\zeta\sim\delta\cot\Lambda$ (to first order in $\delta$),}
+\putblock{60.2}{370.5}{230.7}{%
+\jline{a formula that can be derived from elementary spher-}
+\lline{ical trigonometry.}
+}
+\putblock{60.2}{394.3}{230.7}{%
+\jline{\hspace*{15bp}Thus we obtain the same estimates as in the case of}
+\jline{a pure translation. For small fields the \textit{distinction}}
+\jline{between a translational and a rotational component}
+\jline{cannot be made at all and severe problems must be}
+\jline{expected, e.g. one cannot expect any reasonable esti-}
+\lline{mate of the nearnesses.}
+}
+\putblock{60.2}{465.0}{230.7}{%
+\jline{\hspace*{15bp}The uncertainty in the angle $\Lambda$ (that is: in the}
+\jline{direction of the motion vectors) will be $\delta\Lambda\sim\theta\sin^2\!\Lambda$.}
+\jline{The number $\theta=\alpha/\delta$ is a useful indicator for the}
+\jline{influence of the field diameter. In general, one requires}
+\lline{$\theta\ll1$ for acceptable results.}
+}
+\putblock{60.2}{523.6}{230.7}{%
+\jline{\hspace*{15bp}Note that a wrong estimate of the vanishing point}
+\jline{for the translation results in a wrong depth estimate,}
+\jline{although the depth variations (the ``relief'') are cor-}
+\jline{rectly preserved. On the other hand, an incorrect esti-}
+\jline{mate for the rotational component results in a sys-}
+\jline{tematic (wrong!) slant. An extra complication is that}
+\jline{for a small field there can be no decision of whether a}
+\jline{field is due to translation or to rotation or whatever}
+\jline{mixture of both. All these effects are readily detected in}
+\lline{numerical solutions.}
+}
+\putblock{60.2}{664.8}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont\noindent\textbf{Numerical Experiments}}
+\putblock{60.2}{682.5}{230.7}{%
+\jline{The iterative scheme outlined above has been im-}
+\jline{plemented on a microcomputer. Fiducial points can be}
+\jline{picked at random from different distributions. The}
+\jline{exact motion parallax field is calculated and is per-}
+}
+
+\putblock{309.6}{82.0}{230.7}{%
+\jline{turbed to a specified degree. This perturbed field is used}
+\jline{as the actual input to the algorithm. The solution is}
+\jline{then compared to the ``true'' solution (i.e., the situation}
+\jline{before the perturbation). (Of course, one has to reckon}
+\jline{with the fact that the perturbation changes the input,}
+\jline{thus the ``true'' solution is in general not the solution}
+\jline{with the minimal squared error!) The perturbation}
+\jline{with $\lVert\delta\mathbf p_i\rVert^2=\alpha^2\lVert\mathbf p_i\rVert^2$ could be expected to yield a least}
+\lline{mean squared error of}
+}
+\putblock{309.6}{193.4}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent $\displaystyle E=(1/N)\sum_{i=1}^{N}\alpha^2=\alpha^2$.}
+\putblock{309.6}{225.5}{230.7}{%
+\jline{However, the program will find a lower value because}
+\jline{it picks the ``wrong'' reduced nearnesses: the compo-}
+\jline{nent along the field lines of the translation can be}
+\jline{exactly compensated for! Thus the program can be}
+\jline{expected to obtain a mean least squared error of $\alpha^2/2$.}
+\jline{This is indeed the case for reasonably large fields of}
+\jline{view. Any method that minimizes the estimated error}
+\jline{in some way or other will drive the nearness estimates}
+\jline{off to a wrong solution for the same reason: the}
+\jline{problem is essentially already determined by the inputs}
+\lline{and cannot be circumvented.}
+}
+\putblock{309.6}{355.6}{230.7}{%
+\jline{\hspace*{15bp}We express the quality of the nearness estimates $\mu'_i$}
+\lline{relative to the true values $\mu_i$ as}
+}
+\putblock{309.6}{383.0}{230.7}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent $\displaystyle\text{``nearness scatter''}=
+\frac{\sqrt{\overline{\left(\dfrac{\mu}{\mu'}\right)^2}
+-\overline{\left(\dfrac{\mu}{\mu'}\right)}^{\!2}}}
+{\overline{\left(\dfrac{\mu}{\mu'}\right)}}\cdot100\%$}
+\putblock{309.6}{447.5}{230.7}{%
+\noindent and the nearness correlation as}
+\putblock{309.6}{467.6}{234.2}{%
+\fontsize{10bp}{11.8bp}\selectfont
+\noindent\resizebox{234.2bp}{!}{$\displaystyle\text{``nearness correlation''}=
+\frac{\overline{(\mu-\bar\mu)\,(\mu'-\bar\mu')}}
+{\sqrt{(\overline{\mu^2}-\bar\mu^{\,2})\,
+(\overline{\mu'^2}-\bar\mu'^{\,2})}}\cdot100\%$.}}
+\putblock{309.4}{506.3}{230.7}{%
+\jline{The nearness correlation is insensitive to an average}
+\jline{distance shift but vanishes when the relief is destroyed,}
+\jline{whereas the nearness scatter is highly sensitive to}
+\lline{absolute distance.}
+}
+\putblock{309.4}{553.6}{230.7}{%
+\jline{\hspace*{15bp}All expectations and estimates of the previous}
+\lline{section have been demonstrated in full detail.}
+}
+\putblock{309.4}{577.1}{230.7}{%
+\jline{\hspace*{15bp}We illustrate this with a few numerical examples:}
+\jline{First the case of a pure translation $\mathbf T=(1,0,0)$, a depth}
+\jline{range of 10--11, 100 fiducial points and a full field of}
+\jline{view. Figure 1 shows the dependence of the resulting}
+\jline{least squares sum as a function of the perturbation: the}
+\jline{result is as close to the reciprocal of the square root of}
+\jline{two as could be expected. Figure 2 shows the r.m.s.}
+\jline{angular deviation of the vanishing point: the numerical}
+\jline{result is entirely as expected. The depth correlation for}
+\jline{this case is depicted in Fig. 3. Because of the depth}
+\jline{range (10--11) which has only a 10\% variation, the}
+\jline{decorrelation sets in dramatically when the pertur-}
+\lline{bation exceeds 10\%.}
+}
