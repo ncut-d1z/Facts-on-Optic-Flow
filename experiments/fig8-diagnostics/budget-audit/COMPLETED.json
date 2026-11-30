@@ -1,0 +1,20 @@
+{
+  "completion": "complete",
+  "protocol": "fig8-budget-audit-v1",
+  "baseline_max_iterations": 2000,
+  "extended_max_iterations": 200000,
+  "n_attempted": 2000,
+  "baseline_source_revision": "0e99add3815f0d8f64e275db44451e9c614b3832",
+  "source_dirty": "false",
+  "summary_sha256": "78fcdb4e1e39c33fbff8f9f08952400cd0574e7490b19bba09f410f5f94f7fcc",
+  "comparison_sha256": "43481f6bfd819cc14d81063efb0045c53019f7d91f521ab46bce161f4aa69ff3",
+  "protocol_sha256": "be98ac2ca3e1c2d3d7f03d8d0ff782aeb2a8b9379ae3f772598ef91361f67ecc",
+  "extended_n_success": 1789,
+  "extended_n_iteration_limit": 195,
+  "extended_n_other_failed": 16,
+  "baseline_non_iteration_limit_cases_verified_byte_identical": 1045,
+  "all_sources_and_original_inputs_unchanged": true,
+  "elapsed_seconds": 90.26466466000056,
+  "sum_solver_seconds": 255.86093033199998,
+  "total_actual_iterations": 65182208
+}

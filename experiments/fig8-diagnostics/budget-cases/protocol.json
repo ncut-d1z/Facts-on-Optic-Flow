@@ -1,0 +1,563 @@
+{
+  "purpose": "Diagnose fixed-point convergence using frozen original samples; not a replacement reproduction run",
+  "source_manifest": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/manifest.ini",
+  "source_manifest_sha256": "5205e0229a65f41a935019b43f3ad4e7c8bad523928de013d1a51fb127a20e88",
+  "solver_source_sha256": "fbbc390fb72d556aa32f43411d12a721d59fc619e2c47b8959ac249dfa6745fe",
+  "libfof_core_sha256": "507899534695f7d1a7aced193309b9b529402ec999a60d2ca1f99d940451d43f",
+  "libfof_experiments_sha256": "227aba7bf96921404dedfd599c0315f573420a8c0f4f5f22427be3312d448485",
+  "driver_sha256": "d950e772b23b89421d664998e698ad8c65bc185115dde4adcbe632c50ce897a5",
+  "driver_source_sha256": "2757c36b0f12962296e26a10af969154611063e047cf5f2b8f378a839184f1b7",
+  "sample_selection": "FOV 4, 8, 16 degrees; trial indexes 0, 1, 2 fixed before rerunning",
+  "max_iterations": [
+    2000,
+    20000,
+    200000
+  ],
+  "all_other_solver_options": "unchanged defaults from source paper-fixed-point-v1",
+  "trace": "record_trace=false, retains final iteration",
+  "controls": "no_noise replaces p_measured with recorded p_true, preserving d and point IDs; solver never receives truth",
+  "parallelism": 3,
+  "time_budget_seconds": 240,
+  "cases": [
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000/observations.csv",
+      "input_sha256": "dce2d46a8d5f512ccbcd623583a8c2ac210b6ff7e6b183d115bf31c9c9309ff8",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000/observations.csv",
+      "input_sha256": "dce2d46a8d5f512ccbcd623583a8c2ac210b6ff7e6b183d115bf31c9c9309ff8",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000/observations.csv",
+      "input_sha256": "dce2d46a8d5f512ccbcd623583a8c2ac210b6ff7e6b183d115bf31c9c9309ff8",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial000_no_noise.csv",
+      "input_sha256": "65ca618c2675f6b0e135e7d07ed2c0f2268e3415e1215f8bcdbf814d64643bce",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_no_noise_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial000_no_noise.csv",
+      "input_sha256": "65ca618c2675f6b0e135e7d07ed2c0f2268e3415e1215f8bcdbf814d64643bce",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_no_noise_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial000_no_noise.csv",
+      "input_sha256": "65ca618c2675f6b0e135e7d07ed2c0f2268e3415e1215f8bcdbf814d64643bce",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial000_no_noise_max200000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001/observations.csv",
+      "input_sha256": "1006489837d31b62cc0b8c266ff024393f9f63931dd451c77f41ec7e1d866e06",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001/observations.csv",
+      "input_sha256": "1006489837d31b62cc0b8c266ff024393f9f63931dd451c77f41ec7e1d866e06",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001/observations.csv",
+      "input_sha256": "1006489837d31b62cc0b8c266ff024393f9f63931dd451c77f41ec7e1d866e06",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial001_no_noise.csv",
+      "input_sha256": "bd2c2d928e0b835033c71d23e5481d10b82979c22a03bf4034182cac37fd3ffe",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_no_noise_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial001_no_noise.csv",
+      "input_sha256": "bd2c2d928e0b835033c71d23e5481d10b82979c22a03bf4034182cac37fd3ffe",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_no_noise_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial001_no_noise.csv",
+      "input_sha256": "bd2c2d928e0b835033c71d23e5481d10b82979c22a03bf4034182cac37fd3ffe",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial001_no_noise_max200000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002/observations.csv",
+      "input_sha256": "c8b1f5e36eb1ea04c5bcd2fc23a8cd35f5c9843ad0349edbf7d5a78258a3d2d1",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002/observations.csv",
+      "input_sha256": "c8b1f5e36eb1ea04c5bcd2fc23a8cd35f5c9843ad0349edbf7d5a78258a3d2d1",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002/observations.csv",
+      "input_sha256": "c8b1f5e36eb1ea04c5bcd2fc23a8cd35f5c9843ad0349edbf7d5a78258a3d2d1",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial002_no_noise.csv",
+      "input_sha256": "286311247ac21ec41859ae2951141f2d8209a8508820a9aab6fd268e03046fb4",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_no_noise_max2000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial002_no_noise.csv",
+      "input_sha256": "286311247ac21ec41859ae2951141f2d8209a8508820a9aab6fd268e03046fb4",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_no_noise_max20000"
+    },
+    {
+      "fov_deg": 4,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s001/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov004_trial002_no_noise.csv",
+      "input_sha256": "286311247ac21ec41859ae2951141f2d8209a8508820a9aab6fd268e03046fb4",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov004_trial002_no_noise_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000/observations.csv",
+      "input_sha256": "1008a1f5683d52e237405b4658b378f1a49cd3a95b5c8396dd2b544d90abaa2c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000/observations.csv",
+      "input_sha256": "1008a1f5683d52e237405b4658b378f1a49cd3a95b5c8396dd2b544d90abaa2c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000/observations.csv",
+      "input_sha256": "1008a1f5683d52e237405b4658b378f1a49cd3a95b5c8396dd2b544d90abaa2c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial000_no_noise.csv",
+      "input_sha256": "1b510fa1dbfad807a4ad2bd7582100353af3553e1ca79abc2056945636e71ac9",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_no_noise_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial000_no_noise.csv",
+      "input_sha256": "1b510fa1dbfad807a4ad2bd7582100353af3553e1ca79abc2056945636e71ac9",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_no_noise_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial000_no_noise.csv",
+      "input_sha256": "1b510fa1dbfad807a4ad2bd7582100353af3553e1ca79abc2056945636e71ac9",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial000_no_noise_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001/observations.csv",
+      "input_sha256": "66ee783c3907876eaf8c6c03ae2f692d992b6d48c24e654ee1f0627fd686930d",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001/observations.csv",
+      "input_sha256": "66ee783c3907876eaf8c6c03ae2f692d992b6d48c24e654ee1f0627fd686930d",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001/observations.csv",
+      "input_sha256": "66ee783c3907876eaf8c6c03ae2f692d992b6d48c24e654ee1f0627fd686930d",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial001_no_noise.csv",
+      "input_sha256": "292f7603633cc2577db848502b186bd5d378cc65e1e6c3e75c4acd784aa30902",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_no_noise_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial001_no_noise.csv",
+      "input_sha256": "292f7603633cc2577db848502b186bd5d378cc65e1e6c3e75c4acd784aa30902",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_no_noise_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial001_no_noise.csv",
+      "input_sha256": "292f7603633cc2577db848502b186bd5d378cc65e1e6c3e75c4acd784aa30902",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial001_no_noise_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002/observations.csv",
+      "input_sha256": "8fb60243b1eeda06e029fdb07b9cba81d046a6d8372e62d47d867b31684cd262",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002/observations.csv",
+      "input_sha256": "8fb60243b1eeda06e029fdb07b9cba81d046a6d8372e62d47d867b31684cd262",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002/observations.csv",
+      "input_sha256": "8fb60243b1eeda06e029fdb07b9cba81d046a6d8372e62d47d867b31684cd262",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial002_no_noise.csv",
+      "input_sha256": "2ea75b1709c2e21b03cd28c801cbed497661b42dc44bdef396890a1ea2318c17",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_no_noise_max2000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial002_no_noise.csv",
+      "input_sha256": "2ea75b1709c2e21b03cd28c801cbed497661b42dc44bdef396890a1ea2318c17",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_no_noise_max20000"
+    },
+    {
+      "fov_deg": 8,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s002/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov008_trial002_no_noise.csv",
+      "input_sha256": "2ea75b1709c2e21b03cd28c801cbed497661b42dc44bdef396890a1ea2318c17",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov008_trial002_no_noise_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000/observations.csv",
+      "input_sha256": "66a9b8014cf9159a3cdd7b25afd564fc1a8ad982e2457d92060408eff15cc07c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000/observations.csv",
+      "input_sha256": "66a9b8014cf9159a3cdd7b25afd564fc1a8ad982e2457d92060408eff15cc07c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000/observations.csv",
+      "input_sha256": "66a9b8014cf9159a3cdd7b25afd564fc1a8ad982e2457d92060408eff15cc07c",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial000_no_noise.csv",
+      "input_sha256": "238782f3baf24acd131e03d956c82e3ad2efc4316d4af38531d925eb13d95e98",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_no_noise_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial000_no_noise.csv",
+      "input_sha256": "238782f3baf24acd131e03d956c82e3ad2efc4316d4af38531d925eb13d95e98",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_no_noise_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 0,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000000",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial000_no_noise.csv",
+      "input_sha256": "238782f3baf24acd131e03d956c82e3ad2efc4316d4af38531d925eb13d95e98",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial000_no_noise_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001/observations.csv",
+      "input_sha256": "43468c5a62121bb1382e000e81b957abd7ab646103b8d9f73da8c36a4ef710df",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001/observations.csv",
+      "input_sha256": "43468c5a62121bb1382e000e81b957abd7ab646103b8d9f73da8c36a4ef710df",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001/observations.csv",
+      "input_sha256": "43468c5a62121bb1382e000e81b957abd7ab646103b8d9f73da8c36a4ef710df",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial001_no_noise.csv",
+      "input_sha256": "7e31569d3065535288e030eeb67796e4c565bdf1aed044b72a9cbb3444fd8d55",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_no_noise_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial001_no_noise.csv",
+      "input_sha256": "7e31569d3065535288e030eeb67796e4c565bdf1aed044b72a9cbb3444fd8d55",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_no_noise_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 1,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000001",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial001_no_noise.csv",
+      "input_sha256": "7e31569d3065535288e030eeb67796e4c565bdf1aed044b72a9cbb3444fd8d55",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial001_no_noise_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002/observations.csv",
+      "input_sha256": "8a949c0a7b5c49131b10a476921c2f0d76f4913a8d7ad61e94a9c2fe333d804a",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_original_5pct_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002/observations.csv",
+      "input_sha256": "8a949c0a7b5c49131b10a476921c2f0d76f4913a8d7ad61e94a9c2fe333d804a",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_original_5pct_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "original_5pct",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002/observations.csv",
+      "input_sha256": "8a949c0a7b5c49131b10a476921c2f0d76f4913a8d7ad61e94a9c2fe333d804a",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_original_5pct_max200000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 2000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial002_no_noise.csv",
+      "input_sha256": "20eef12e57c09c387dd207bd9108912e45dfb763d19e5d6dfbb3f25e96fd5c67",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_no_noise_max2000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 20000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial002_no_noise.csv",
+      "input_sha256": "20eef12e57c09c387dd207bd9108912e45dfb763d19e5d6dfbb3f25e96fd5c67",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_no_noise_max20000"
+    },
+    {
+      "fov_deg": 16,
+      "trial_index": 2,
+      "noise_mode": "no_noise",
+      "max_iterations": 200000,
+      "source_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/groups/g8/trials/s003/t000002",
+      "input_path": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/controls/fov016_trial002_no_noise.csv",
+      "input_sha256": "20eef12e57c09c387dd207bd9108912e45dfb763d19e5d6dfbb3f25e96fd5c67",
+      "output_dir": "/workspace/scratch/9893e69740fe/tmp/fig8-diagnostics/runs/fov016_trial002_no_noise_max200000"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+schema_version,solver_status,orientation_status,t_x,t_y,t_z,R_x,R_y,R_z,fit_mse_raw,fit_mse_status,fit_mse_work,flow_scale,iterations,stationarity,positive_mu_fraction,candidate_only,R_work_x,R_work_y,R_work_z
+1,IterationLimit,Resolved,0.99999999999997502,2.2436215262139116e-07,-1.7976229531078679e-09,-6.876819113657797e-11,-1.5036451931374543e-10,-1.1494730516549009e-08,9.1131001775794099e-21,Valid,1.5576048004250909e-17,0.024188249167105533,200000,2.070038515717663e-11,1,true,-2.8430412908966682e-09,-6.2164284101319551e-09,-4.7521961747364105e-07

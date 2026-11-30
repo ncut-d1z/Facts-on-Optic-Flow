@@ -1,0 +1,30 @@
+name: Ubuntu 24.04 build
+on:
+  pull_request:
+  push:
+    branches: [feat/paper-reproduction]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gcc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Install approved dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libeigen3-dev python3-matplotlib
+      - name: Record toolchain
+        run: |
+          cmake --version
+          g++ --version
+          make --version
+          /usr/bin/python3 -c "import matplotlib; print(matplotlib.__version__)"
+      - name: Configure and build
+        run: |
+          cmake -S . -B build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=g++ -DPython3_EXECUTABLE=/usr/bin/python3
+          cmake --build build --parallel 2
+      - name: Test
+        run: ctest --test-dir build --output-on-failure

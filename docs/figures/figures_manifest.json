@@ -1,0 +1,645 @@
+{
+  "schema_version": "1",
+  "created_at_utc": "2026-11-29T09:08:58.248457+00:00",
+  "input_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final",
+  "output_dir": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/docs/figures",
+  "requested_figures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "command": [
+    "--input-dir",
+    "results/paper-v1-final",
+    "--output-dir",
+    "docs/figures",
+    "--validate"
+  ],
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "errors": [],
+  "figures": [
+    {
+      "figure_id": 1,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "Passed",
+      "series": [
+        {
+          "metric": "fit_rms_relative_pct",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 11,
+          "n_valid_trials": 2192,
+          "n_failed_trials": 8,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig01.png",
+          "size_bytes": 276050,
+          "sha256": "9ffdb1efd8a82f0cbacf3690eb05166e1affa206d2bab7de9197c2c1c8b78d34"
+        },
+        {
+          "path": "fig01.svg",
+          "size_bytes": 147925,
+          "sha256": "e8908e62bfb08eab28a40b3f744f845cb6566935cab2e2a824a4333694e51f1a"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig01/trials.csv",
+          "size_bytes": 1926302,
+          "sha256": "c8d820c7f01c050a45c572ac637de7d38dec34001ca4820631c11d51336b5185"
+        },
+        {
+          "path": "fig01/summary.csv",
+          "size_bytes": 2594,
+          "sha256": "4323926fe77c5f873dca2b703b4e6158558c9f1aa37f283fe40f3c4320ebcaad"
+        }
+      ],
+      "referenced_source_files": 10402,
+      "statistical_validation": {
+        "status": "Passed",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "predeclared_log_slope",
+            "metric": "fit_rms_relative_pct",
+            "status": "Passed",
+            "slope": 0.9990609176161094,
+            "reference_band": [
+              0.7,
+              1.3
+            ],
+            "minimum_valid_fraction": 1.0,
+            "required_valid_fraction": 0.95,
+            "note": "Engineering acceptance target; not a theorem of the paper."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 2,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "Passed",
+      "series": [
+        {
+          "metric": "translation_angle_deg",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 9,
+          "n_valid_trials": 1792,
+          "n_failed_trials": 8,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig02.png",
+          "size_bytes": 324928,
+          "sha256": "e13758375222ca4fdb5e7baa46ff2e2bfea0452bec9ec7f683c6cadb14dd03f3"
+        },
+        {
+          "path": "fig02.svg",
+          "size_bytes": 182300,
+          "sha256": "721719324b8c02dcf9676ee53a8dc63f9c18898a119350799cc1e7248cb5502b"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig02/trials.csv",
+          "size_bytes": 1926302,
+          "sha256": "65a9f60da08479e6aff7972443184244fef325eba5bcb7014af73a948b96f2b0"
+        },
+        {
+          "path": "fig02/summary.csv",
+          "size_bytes": 2673,
+          "sha256": "6376d4262a0b65f344a2a3f1b64e5c3f40dcf8978e9a2188d683b36eb52c2533"
+        }
+      ],
+      "referenced_source_files": 10402,
+      "statistical_validation": {
+        "status": "Passed",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "predeclared_log_slope",
+            "metric": "translation_angle_deg",
+            "status": "Passed",
+            "slope": 0.9857406584504231,
+            "reference_band": [
+              0.7,
+              1.3
+            ],
+            "minimum_valid_fraction": 1.0,
+            "required_valid_fraction": 0.95,
+            "note": "Engineering acceptance target; not a theorem of the paper."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 3,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "NotRun",
+      "series": [
+        {
+          "metric": "paper_nearness_correlation_pct",
+          "aggregate_kind": "mean",
+          "n_displayed_scans": 13,
+          "n_valid_trials": 2427,
+          "n_failed_trials": 173,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig03.png",
+          "size_bytes": 298289,
+          "sha256": "6e817810a8740f1fd3e632f994069bd58b87d5c091bcf7b493fcaafd921c3260"
+        },
+        {
+          "path": "fig03.svg",
+          "size_bytes": 177685,
+          "sha256": "e96e08aac14330d306c19544d5955a0ee6c78b7162aed04c061a8ef88c750214"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig03/trials.csv",
+          "size_bytes": 1926302,
+          "sha256": "67aec17ca57d8cfdd45c4f372f4f3bb6fbda892b90d151516ed7b88a3b5ca59e"
+        },
+        {
+          "path": "fig03/summary.csv",
+          "size_bytes": 2673,
+          "sha256": "077736fbb210babee0b8a835922d6a0fdf3be1aba7fdaf6f886b89427022c47c"
+        }
+      ],
+      "referenced_source_files": 10402,
+      "statistical_validation": {
+        "status": "NotRun",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "qualitative_paper_trend",
+            "status": "NotRun",
+            "note": "Review the plotted values and failures; no undisclosed numerical threshold is imposed."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 4,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "Passed",
+      "series": [
+        {
+          "metric": "rotation_vector_error_pct",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 9,
+          "n_valid_trials": 1800,
+          "n_failed_trials": 0,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig04.png",
+          "size_bytes": 288763,
+          "sha256": "e98567ea53845ed64107f779701936b1b2c085ae30a6ef714671dbca62ba4526"
+        },
+        {
+          "path": "fig04.svg",
+          "size_bytes": 168196,
+          "sha256": "dbf2b5168174bf9068d99b2cbd6aba91e6fa3d07cc4b930c29043cfe1f066206"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig04/trials.csv",
+          "size_bytes": 1235867,
+          "sha256": "c554acda5f051b397bae4911729d2f918f660d4a9887e901b42b68f8b85ebc7c"
+        },
+        {
+          "path": "fig04/summary.csv",
+          "size_bytes": 1932,
+          "sha256": "85f83cce559f6d873efb441e4a3be927c3e272881250a3b1e5f371c9bed96783"
+        }
+      ],
+      "referenced_source_files": 7202,
+      "statistical_validation": {
+        "status": "Passed",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "predeclared_log_slope",
+            "metric": "rotation_vector_error_pct",
+            "status": "Passed",
+            "slope": 0.9905678954731378,
+            "reference_band": [
+              0.7,
+              1.3
+            ],
+            "minimum_valid_fraction": 1.0,
+            "required_valid_fraction": 0.95,
+            "note": "Engineering acceptance target; not a theorem of the paper."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 5,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "Passed",
+      "series": [
+        {
+          "metric": "rotation_vector_error_pct",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 8,
+          "n_valid_trials": 1461,
+          "n_failed_trials": 139,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        },
+        {
+          "metric": "translation_vector_error_pct",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 8,
+          "n_valid_trials": 1461,
+          "n_failed_trials": 139,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        },
+        {
+          "metric": "paper_nearness_scatter_pct",
+          "aggregate_kind": "mean",
+          "n_displayed_scans": 8,
+          "n_valid_trials": 1460,
+          "n_failed_trials": 139,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 1,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig05.png",
+          "size_bytes": 448924,
+          "sha256": "3b6a964f6bc121e2f16cb4ef648631da75aa90ee37833b32e42cd17b8cd8fb23"
+        },
+        {
+          "path": "fig05.svg",
+          "size_bytes": 299333,
+          "sha256": "c221d571a52279467bb08d65df62e4cc3d4c9bb0460a7eaa4da728c0b148cb1b"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig05/trials.csv",
+          "size_bytes": 1188044,
+          "sha256": "30720244bff839605b14e67c1b487c9ddca9f650909ba8558fed7fa377c2837a"
+        },
+        {
+          "path": "fig05/summary.csv",
+          "size_bytes": 4393,
+          "sha256": "1efa328dbc1a741aa8dc434117ec290e6bc6622503d663cb0338e98f86247c63"
+        }
+      ],
+      "referenced_source_files": 6402,
+      "statistical_validation": {
+        "status": "Passed",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "predeclared_log_slope",
+            "metric": "rotation_vector_error_pct",
+            "status": "Passed",
+            "slope": -0.500279680961984,
+            "reference_band": [
+              -0.8,
+              -0.2
+            ],
+            "minimum_valid_fraction": 1.0,
+            "required_valid_fraction": 0.95,
+            "note": "Engineering acceptance target; not a theorem of the paper."
+          },
+          {
+            "check": "predeclared_log_slope",
+            "metric": "translation_vector_error_pct",
+            "status": "Passed",
+            "slope": -0.4945227176711605,
+            "reference_band": [
+              -0.8,
+              -0.2
+            ],
+            "minimum_valid_fraction": 1.0,
+            "required_valid_fraction": 0.95,
+            "note": "Engineering acceptance target; not a theorem of the paper."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 6,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "NotRun",
+      "series": [
+        {
+          "metric": "translation_vector_error_pct",
+          "aggregate_kind": "rms",
+          "n_displayed_scans": 7,
+          "n_valid_trials": 897,
+          "n_failed_trials": 503,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig06.png",
+          "size_bytes": 296773,
+          "sha256": "60f07a6dd943710368a8bbb15a0ce0f4ed6749cb255492e712107ccf811e3699"
+        },
+        {
+          "path": "fig06.svg",
+          "size_bytes": 166019,
+          "sha256": "6d00ad8f3d8f0345d964ed13464abc4596e479250f9341b4d3ca180372e0b7dd"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig06/trials.csv",
+          "size_bytes": 1098603,
+          "sha256": "2fa5d5f549c91f749f5eb4bde71592d5a50931365f72fd630ac60f05556c5bd8"
+        },
+        {
+          "path": "fig06/summary.csv",
+          "size_bytes": 1542,
+          "sha256": "3e909b07ed41dc3de2eccbf4ed74f92377f01fec160ddd8da31e6f31b18b677c"
+        }
+      ],
+      "referenced_source_files": 5602,
+      "statistical_validation": {
+        "status": "NotRun",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "qualitative_paper_trend",
+            "status": "NotRun",
+            "note": "Review the plotted values and failures; no undisclosed numerical threshold is imposed."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 7,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "NotRun",
+      "series": [
+        {
+          "metric": "paper_nearness_correlation_pct",
+          "aggregate_kind": "mean",
+          "n_displayed_scans": 7,
+          "n_valid_trials": 897,
+          "n_failed_trials": 503,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig07.png",
+          "size_bytes": 287179,
+          "sha256": "17c470e75881f3c777a15af22a525b5e53ba29857fdac6bcf3351c0b6d405f30"
+        },
+        {
+          "path": "fig07.svg",
+          "size_bytes": 138190,
+          "sha256": "6c3eb2ffd0e606ffe0c21f48b105d2ea7db03d7acab5842ebad6cc08a919ae7e"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig07/trials.csv",
+          "size_bytes": 1098603,
+          "sha256": "bee85868fa160d43a30c6859a9d7501e37a651aa418b49f2375d386492ec9691"
+        },
+        {
+          "path": "fig07/summary.csv",
+          "size_bytes": 1560,
+          "sha256": "bd2a088c2f381812d4b96a000d7d0f42015920e79b72c76bdd7ccd9e52b2c880"
+        }
+      ],
+      "referenced_source_files": 5602,
+      "statistical_validation": {
+        "status": "NotRun",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "qualitative_paper_trend",
+            "status": "NotRun",
+            "note": "Review the plotted values and failures; no undisclosed numerical threshold is imposed."
+          }
+        ]
+      }
+    },
+    {
+      "figure_id": 8,
+      "render_status": "Rendered",
+      "data_status": "Complete",
+      "data_validation_status": "Passed",
+      "validation_status": "NotRun",
+      "series": [
+        {
+          "metric": "paper_nearness_scatter_pct",
+          "aggregate_kind": "mean",
+          "n_displayed_scans": 10,
+          "n_valid_trials": 1037,
+          "n_failed_trials": 960,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 3,
+          "n_nonpositive_log_omitted": 0
+        },
+        {
+          "metric": "paper_nearness_correlation_pct",
+          "aggregate_kind": "mean",
+          "n_displayed_scans": 10,
+          "n_valid_trials": 1040,
+          "n_failed_trials": 960,
+          "n_undefined_trials": 0,
+          "n_nonphysical_trials": 0,
+          "n_nonpositive_log_omitted": 0
+        }
+      ],
+      "trials_per_scan": 200,
+      "run_class": "formal",
+      "outputs": [
+        {
+          "path": "fig08.png",
+          "size_bytes": 288357,
+          "sha256": "a66cb34ce9329dad0789324e96faf0118840337d5f7746c7d055fe12c869ca5b"
+        },
+        {
+          "path": "fig08.svg",
+          "size_bytes": 147457,
+          "sha256": "8fc3dea1310429f46f900a8c0f2d6331b92f167167efa1c347bc1f362a6b1f8a"
+        }
+      ],
+      "inputs": [
+        {
+          "path": "fig08/trials.csv",
+          "size_bytes": 1498411,
+          "sha256": "0bedec2283b6172f3d9110b26ef112d6f2a5a994425df72b41da21324b50bf47"
+        },
+        {
+          "path": "fig08/summary.csv",
+          "size_bytes": 3122,
+          "sha256": "cc54adee76c595bc52ef38f0cdc50619be351321eced6c18f7e285ec79951f23"
+        }
+      ],
+      "referenced_source_files": 8002,
+      "statistical_validation": {
+        "status": "NotRun",
+        "checks": [
+          {
+            "check": "formal_attempt_count",
+            "status": "Passed",
+            "actual": 200,
+            "required": 200
+          },
+          {
+            "check": "qualitative_paper_trend",
+            "status": "NotRun",
+            "note": "Review the plotted values and failures; no undisclosed numerical threshold is imposed."
+          }
+        ]
+      }
+    }
+  ],
+  "status": "RenderedReviewRequired",
+  "validation_scope": "Input/summary integrity, plus explicitly requested statistical checks; not a claim of author-code equivalence.",
+  "run_manifest": {
+    "path": "manifest.ini",
+    "size_bytes": 2931,
+    "sha256": "5205e0229a65f41a935019b43f3ad4e7c8bad523928de013d1a51fb127a20e88"
+  },
+  "protocol": {
+    "algorithm": "paper-fixed-point-v1",
+    "noise": "relative-tangent-gaussian-v1",
+    "random": "mt19937-64-midpoint52-boxmuller-v1",
+    "init": "second-moment",
+    "trace_policy": "final_only",
+    "truth_access": "generator_and_evaluator_only",
+    "direction_distribution": "uniform_solid_angle",
+    "distance_distribution": "uniform_radius",
+    "figure4_prior": "rotation-only",
+    "rho_representative": "geometric_midpoint",
+    "figure8_center": "0.7071067811865475244,0.7071067811865475244,0",
+    "figure8_center_translation_angle_deg": "45",
+    "raw_trial_layout": "groups/g<id>/trials/s<scan>/t<trial>"
+  },
+  "source_run": {
+    "schema_version": "1",
+    "preset": "paper-v1",
+    "trials": "200",
+    "seed": "19870601",
+    "status": "CompletedWithFailures",
+    "completion": "complete",
+    "requested_figures": "1,2,3,4,5,6,7,8",
+    "run_kind": "formal",
+    "failure_policy": "record",
+    "started_utc": "2026-11-29T09:07:56Z",
+    "last_update_utc": "2026-11-29T09:08:58Z",
+    "n_attempted": "9400",
+    "n_success": "7625",
+    "n_failed": "1775",
+    "exit_code": "0"
+  },
+  "matplotlib": "3.10.8",
+  "source_file_index": {
+    "path": "file_index.csv",
+    "size_bytes": 8661130,
+    "sha256": "0b567873f5490ee1c1b37ac510b20827cf34d05b69bdf08d741ee0bb494293ea"
+  },
+  "exit_code": 0
+}

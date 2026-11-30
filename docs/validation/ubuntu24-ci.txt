@@ -1,0 +1,19 @@
+Verified workflow: https://github.com/ncut-d1z/Facts-on-Optic-Flow/actions/runs/46245644037
+Source commit: 0e99add3815f0d8f64e275db44451e9c614b3832
+Job: 141292053991
+Conclusion: success
+The following lines are an excerpt from the actual GitHub Actions job log.
+
+2026-11-29T09:05:12.7532881Z Ubuntu
+2026-11-29T09:05:12.7533264Z 24.04.5
+2026-11-29T09:05:12.7534813Z Image: ubuntu-24.04
+2026-11-29T09:06:42.9670956Z cmake version 3.31.6
+2026-11-29T09:06:43.0897233Z g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+2026-11-29T09:06:43.1235103Z GNU Make 4.3
+2026-11-29T09:06:43.3317269Z 3.6.3
+2026-11-29T09:06:45.2502639Z -- Found Python3: /usr/bin/python3 (found suitable version "3.12.3", minimum required is "3.9") found components: Interpreter
+2026-11-29T09:07:04.4581578Z 1/4 Test #1: solver ...........................   Passed    0.00 sec
+2026-11-29T09:07:04.4924137Z 2/4 Test #2: experiments ......................   Passed    0.03 sec
+2026-11-29T09:07:04.5562309Z 3/4 Test #3: cli ..............................   Passed    0.06 sec
+2026-11-29T09:07:06.2909013Z 4/4 Test #4: plotting .........................   Passed    1.73 sec
+2026-11-29T09:07:06.2911369Z 100% tests passed, 0 tests failed out of 4

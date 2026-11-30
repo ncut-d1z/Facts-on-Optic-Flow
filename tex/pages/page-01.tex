@@ -1,0 +1,92 @@
+% Printed page 247. The original wording and page layout are retained.
+\putblock{58.8}{56.6}{200}{\fontsize{9bp}{10bp}\selectfont
+\noindent Biol. Cybern. 56, 247--254 (1987)}
+\putfigure{443.5}{41.0}{95.4}{journal-logo.png}
+\putblock{59.28}{192.0}{300}{\fontsize{15.2bp}{16bp}\selectfont\bfseries
+\noindent Facts on Optic Flow}
+\putblock{59.28}{219.0}{420}{\fontsize{11bp}{12bp}\selectfont
+\noindent J.J. Koenderink and Andrea J. van Doorn}
+\putblock{59.52}{235.8}{490}{\fontsize{9.2bp}{10bp}\selectfont
+\noindent Department of Medical and Physiological Physics, Physics Laboratory, RUU, NL-3584 CC Utrecht, The Netherlands}
+
+\putblock{60.0}{270.3}{229.5}{%
+\jline{\textbf{Abstract.} We employ an optimal solution to both the}
+\jline{``shape from motion problem'' and the related problem}
+\jline{of the estimation of self-movement on a purely optical}
+\jline{basis to deduce practical rules of thumb for the limits of}
+\jline{the optic flow information content in the presence of}
+\jline{perturbation of the motion parallax field. The results}
+\jline{are illustrated and verified by means of a computer}
+\lline{simulation.}
+\jline{\hspace*{15bp}The results allow estimates of the accuracy of depth}
+\jline{and egomotion estimates as a function of the accuracy}
+\jline{of data sampling and the width of field of view, as well}
+\jline{as estimates of the interaction between rotational and}
+\lline{translational components of the movement.}
+}
+\putblock{60.0}{440.6}{229.5}{\noindent\rule{229.5bp}{0.4bp}}
+\putblock{59.76}{465.1}{229.5}{\fontsize{10bp}{11.8bp}\selectfont\noindent\textbf{Introduction}}
+\putblock{59.76}{482.7}{229.5}{%
+\jline{Optic flow has come to be regarded as a rich source of}
+\jline{information concerning egomotion and environ-}
+\jline{mental layout for locomoting organisms and ma-}
+\jline{chines. Accelerated through the inspiring work of}
+\jline{Gibson (1950) in the fifties and sixties the importance}
+\jline{of optic flow information in navigation, manipulation}
+\jline{and control, detection of surface slant (e.g., the floor to}
+\jline{move on), and object recognition has come to be fully}
+\jline{appreciated. Many algorithms have been described}
+\jline{and have been implemented for specific tasks (Ullman}
+\jline{1979; Koenderink and van Doorn 1976, 1981;}
+\jline{Longuet-Higgins and Prazdny 1980; Maybank 1986;}
+\lline{Bruss and Horn 1983).}
+\jline{\hspace*{15bp}For the practitioner it has become an acknowl-}
+\jline{edged fact that the results of these algorithms often}
+\jline{leave much to be desired from the point of robustness,}
+\jline{i.e., are very vulnerable to inaccuracies in the flow}
+\jline{measurements and noise intrusion. Reactions have}
+\jline{been twofold, firstly a common reaction is that optic}
+\jline{flow information is worthless for certain tasks and a}
+\jline{second that the algorithms themselves are inherently}
+}
+\putblock{309.12}{270.3}{230.0}{%
+\jline{no good (e.g., use too high an order of differentiation,}
+\lline{etc.).}
+\jline{\hspace*{15bp}It is the purpose of the present paper to disclose the}
+\jline{inherent limits on optic flow information. Thus our}
+\jline{aim is to answer the following question: Given an optic}
+\jline{flow field (given in a well defined format) what are the}
+\jline{limits on the accuracy with which a certain feature can}
+\jline{be abstracted \textit{at all} (i.e., by an optimum algorithm). The}
+\jline{``format'' will mean such things as number of fiducial}
+\jline{points, field of view, positional and velocity accuracies,}
+\jline{etc. The ``features'' include the direction of translation,}
+\jline{the rotation, the (``reduced'', v.i.) distances, etc. Thus}
+\jline{we want to set the limits to optic flow input informa-}
+\jline{tion. Anything that is not specified in the input can}
+\jline{obviously never be extracted by no matter how smart}
+\jline{an algorithm. We propose to answer these questions}
+\jline{through solution of the optimalization problem (in the}
+\jline{least squares sense) for the extraction of these features.}
+\jline{This solution will be used to study the limits of}
+\jline{accuracy numerically. Moreover, this solution pro-}
+\jline{vides a novel solution of the ``shape from motion}
+\jline{problem'' that has the merit of disclosing quite ex-}
+\jline{plicitely when and why certain information becomes}
+\jline{lost. However, the main thrust of this paper is not the}
+\jline{algorithm, but the discussion of the intrinsic tolerance}
+\lline{in optic flow problems.}
+}
+\putblock{309.36}{595.3}{230}{\fontsize{10bp}{11.8bp}\selectfont\noindent\textbf{Statement of the Problem}}
+\putblock{309.12}{612.7}{230}{%
+\jline{The following idealized model will serve: A ``vantage}
+\jline{point'' (first nodal point of an eye, a camera,\ldots) moves}
+\jline{on some path through an environment that contains a}
+\jline{number of ``fiducial points''. One may think of the}
+\jline{fiducial points as landmarks that can be recognized for}
+\jline{the duration of a short span of time and thus serve as}
+\jline{markers for the optic flow. The flow is then specified}
+\jline{through a finite number of vectors only, not through a}
+\jline{continuous field. The layout of the framework of}
+\jline{fiducial points is considered fixed in space [this is the}
+}

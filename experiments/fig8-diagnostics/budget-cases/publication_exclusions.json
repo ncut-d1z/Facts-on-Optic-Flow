@@ -1,0 +1,10 @@
+{
+  "reason": "Compiled local driver is reproducible from diagnostic_driver.cpp and excluded from source/data publication. Original diagnostic_index.csv is preserved as run provenance. Use publication_file_index.csv to validate this published subset.",
+  "excluded_original_run_files": [
+    {
+      "relative_path": "diagnostic_driver",
+      "size_bytes": "200832",
+      "sha256": "d950e772b23b89421d664998e698ad8c65bc185115dde4adcbe632c50ce897a5"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "status": "Passed",
+  "checked_utc": "2026-11-29T09:16:23.352077+00:00",
+  "verification": "tarfile r|gz streaming; relative path, declared/read byte counts and SHA-256 checked for every regular member; no extraction",
+  "source_revision": "0e99add3815f0d8f64e275db44451e9c614b3832",
+  "run_directory": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final",
+  "index_path": "/workspace/scratch/9893e69740fe/Facts-on-Optic-Flow/results/paper-v1-final/file_index.csv",
+  "index_sha256": "0b567873f5490ee1c1b37ac510b20827cf34d05b69bdf08d741ee0bb494293ea",
+  "archive_count": 7,
+  "expected_regular_files": 75200,
+  "observed_regular_files": 75200,
+  "unique_regular_files": 75200,
+  "matched_regular_files": 75200,
+  "expected_size_bytes": 1505938629,
+  "observed_size_bytes": 1505938629,
+  "compressed_size_bytes": 649286229,
+  "index_duplicate_paths": [],
+  "duplicate_archive_paths": [],
+  "missing_paths": [],
+  "unexpected_paths": [],
+  "archives": [
+    {
+      "archive": "optic-flow-paper-v1-raw-g123.tar.gz",
+      "compressed_size_bytes": 51023373,
+      "regular_files": 20800,
+      "directories": 2615,
+      "uncompressed_size_bytes": 112515179,
+      "matched_files": 20800,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g4.tar.gz",
+      "compressed_size_bytes": 24657350,
+      "regular_files": 14400,
+      "directories": 1811,
+      "uncompressed_size_bytes": 62168657,
+      "matched_files": 14400,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g5-n10000.tar.gz",
+      "compressed_size_bytes": 348191759,
+      "regular_files": 1600,
+      "directories": 201,
+      "uncompressed_size_bytes": 815877864,
+      "matched_files": 1600,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g5-n3000.tar.gz",
+      "compressed_size_bytes": 104997830,
+      "regular_files": 1600,
+      "directories": 201,
+      "uncompressed_size_bytes": 244842327,
+      "matched_files": 1600,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g5-small.tar.gz",
+      "compressed_size_bytes": 52699555,
+      "regular_files": 9600,
+      "directories": 1206,
+      "uncompressed_size_bytes": 121399193,
+      "matched_files": 9600,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g67.tar.gz",
+      "compressed_size_bytes": 27826502,
+      "regular_files": 11200,
+      "directories": 1409,
+      "uncompressed_size_bytes": 61091010,
+      "matched_files": 11200,
+      "errors": [],
+      "status": "Passed"
+    },
+    {
+      "archive": "optic-flow-paper-v1-raw-g8.tar.gz",
+      "compressed_size_bytes": 39889860,
+      "regular_files": 16000,
+      "directories": 2012,
+      "uncompressed_size_bytes": 88044399,
+      "matched_files": 16000,
+      "errors": [],
+      "status": "Passed"
+    }
+  ],
+  "elapsed_seconds": 9.164,
+  "source_dirty": "false"
+}

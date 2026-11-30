@@ -1,0 +1,11 @@
+fov_deg,n_success,success_has_negative_nearness,success_correlation_below_90pct,success_negative_correlation,success_objective_worse_than_truth,n_iteration_limit,last_e_E_violations,last_e_t_violations,last_e_R_violations,last_e_mu_violations,last_e_g_violations
+2,92,61,14,12,5,100,68,98,98,100,88
+4,121,25,3,3,0,78,54,77,78,77,61
+8,183,6,0,0,0,17,3,15,17,16,11
+16,200,0,0,0,0,0,0,0,0,0,0
+32,200,0,0,0,0,0,0,0,0,0,0
+64,200,0,0,0,0,0,0,0,0,0,0
+128,197,5,0,0,0,0,0,0,0,0,0
+180,196,1,0,0,0,0,0,0,0,0,0
+256,200,1,0,0,0,0,0,0,0,0,0
+360,200,1,0,0,0,0,0,0,0,0,0

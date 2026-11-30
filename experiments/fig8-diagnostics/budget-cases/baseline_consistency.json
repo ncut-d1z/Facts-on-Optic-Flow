@@ -1,0 +1,92 @@
+[
+  {
+    "fov_deg": 4,
+    "trial_index": 0,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 4,
+    "trial_index": 1,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 4,
+    "trial_index": 2,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 8,
+    "trial_index": 0,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 8,
+    "trial_index": 1,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 8,
+    "trial_index": 2,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 16,
+    "trial_index": 0,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 16,
+    "trial_index": 1,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  },
+  {
+    "fov_deg": 16,
+    "trial_index": 2,
+    "input_sha256_unchanged": true,
+    "byte_identical_to_original": {
+      "estimate.csv": true,
+      "features.csv": true,
+      "iterations.csv": true
+    }
+  }
+]

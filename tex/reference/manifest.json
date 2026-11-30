@@ -1,0 +1,25 @@
+{
+  "title": "Facts on Optic Flow",
+  "authors": [
+    "J. J. Koenderink",
+    "Andrea J. van Doorn"
+  ],
+  "journal": "Biological Cybernetics",
+  "volume": "56",
+  "pages": "247–254",
+  "year": 1987,
+  "source": "reference/original.pdf",
+  "source_uploaded_name": "Facts on optic flow (J. J. Koenderink Andrea J. Doorn) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "source_sha256": "8f495bf993784edfa1f8ee64c81ca849ce556e0d9cc0c923808a9282ab24373a",
+  "source_bytes": 707146,
+  "pdf_pages": 8,
+  "media_box_bp": [
+    0,
+    0,
+    597.280029296875,
+    785
+  ],
+  "policy": "Transcribe the visible source without correcting apparent errors; OCR is not authoritative.",
+  "figures": "Eight lossless crops of the original embedded page images; no plots regenerated.",
+  "source_stored_in_repository": true
+}
